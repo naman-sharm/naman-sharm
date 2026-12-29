@@ -12,18 +12,75 @@ I am passionate about Data Science, Machine Learning, and developing practical a
 
 ## 🛠️ Technical Skills
 
-**Languages:** Python, SQL, JavaScript
+### 💻 Programming Languages
+- Python
+- SQL
+- Java
+- JavaScript
 
-**Data Science:** Pandas, NumPy, Scikit-learn, Machine Learning
+### 📊 Data Science & Data Analytics
+- Data Analysis
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Preprocessing
+- Statistical Analysis
+- Feature Engineering
+- Data Visualization
 
-**Data Visualization:** Power BI, Matplotlib
+### 🤖 Machine Learning & Deep Learning
+- Machine Learning
+- Supervised & Unsupervised Learning
+- Regression & Classification
+- Model Evaluation
+- Scikit-learn
+- TensorFlow
+- Keras
+- Deep Learning
+- LSTM
 
-**Database:** SQLite, MySQL
+### 📚 Python Libraries
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 
-**Web Development:** HTML, CSS, Bootstrap, Streamlit
+### 🗄️ Database & SQL
+- MySQL
+- SQLite
+- SQL Queries
+- Joins
+- Subqueries
+- CTEs
+- Window Functions
+- Data Filtering & Aggregation
 
-**Tools:** Git, GitHub, VS Code
+### 📈 Data Visualization & BI Tools
+- Microsoft Power BI
+- Microsoft Excel
+- Data Visualization
+- Dashboard Development
 
+### 🌐 Web Development
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
+- Flask
+- FastAPI
+- Streamlit
+
+### 🧰 Tools & Platforms
+- Git
+- GitHub
+- Visual Studio Code
+- Jupyter Notebook
+- Google Colab
+- VS Code
+
+### ⚙️ Other Skills
+- Problem Solving
+- Data Preprocessing
+- Model Training & Testing
+- Data-Driven Decision Making
 ## 🚀 Featured Project
 
 ### 🧠 Text-to-SQL with Clarification Engine
